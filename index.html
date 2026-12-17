@@ -5,18 +5,71 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Laxmikant Polity Mega Test – 100 Questions</title>
 <style>
-:root{--bg:#0b1220;--panel:#121e32;--panel2:#1a2b45;--gold:#f5c451;--text:#f5f7fb;--muted:#a9b7cc;--green:#22c55e;--red:#ef4444;--blue:#60a5fa}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#1d3557 0,#0b1220 55%);font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--text);min-height:100vh;padding:20px}
-.wrap{max-width:900px;margin:auto}.hero{background:linear-gradient(135deg,#172b49,#101827);border:1px solid #365477;border-radius:22px;padding:25px;text-align:center;box-shadow:0 15px 45px #0006}
-.kicker{color:var(--gold);font-weight:800;letter-spacing:2px;font-size:13px}.hero h1{margin:10px 0;font-size:clamp(25px,5vw,39px)}.hero p{color:var(--muted);margin:5px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}.stat{background:#13233a;border:1px solid #2d4667;border-radius:14px;padding:12px;text-align:center}.stat b{display:block;font-size:23px;color:var(--gold)}.stat span{font-size:12px;color:var(--muted)}
-.progress{height:9px;background:#25364f;border-radius:20px;overflow:hidden;margin:15px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#60a5fa,#f5c451);transition:width .3s}
-.card{background:var(--panel);border:1px solid #2b4261;border-radius:20px;padding:22px;margin-top:15px}.roundline{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.pill{background:#273c59;color:var(--gold);border-radius:30px;padding:7px 12px;font-weight:bold;font-size:13px}.qno{color:var(--muted);font-size:14px}.question{font-size:21px;line-height:1.55;margin:22px 0}
-.options{display:grid;gap:10px}.option{border:1px solid #3a5272;background:#192a42;color:var(--text);padding:14px 15px;border-radius:12px;text-align:left;font-size:16px;cursor:pointer;transition:.2s}.option:hover:not(:disabled){border-color:var(--gold);transform:translateY(-1px)}.option:disabled{cursor:default;opacity:1}.option.correct{background:#123b2a;border-color:var(--green)}.option.wrong{background:#451d26;border-color:var(--red)}.feedback{display:none;margin-top:15px;padding:13px;border-radius:12px;line-height:1.5}.feedback.show{display:block}.feedback.good{background:#123b2a;border:1px solid var(--green)}.feedback.bad{background:#451d26;border:1px solid var(--red)}
-.student-input{width:100%;padding:13px;border-radius:10px;border:1px solid #3a5272;background:#192a42;color:#fff;font-size:16px}.controls{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:800;font-size:15px;cursor:pointer}.primary{background:var(--gold);color:#172033}.secondary{background:#263c5b;color:white}.btn:disabled{opacity:.4;cursor:not-allowed}
-.rounds{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;margin-top:12px}.rounddot{background:#1b2b43;border:1px solid #344c6c;border-radius:9px;padding:9px 2px;text-align:center;font-size:12px;color:var(--muted)}.rounddot.done{background:#123b2a;color:#86efac;border-color:#22c55e}.rounddot.active{border-color:var(--gold);color:var(--gold)}
-.result{display:none;text-align:center}.result.show{display:block}.scorebig{font-size:52px;color:var(--gold);font-weight:900}.review{margin-top:18px;text-align:left}.review details{background:#172840;border:1px solid #344c6c;border-radius:10px;padding:11px;margin:8px 0}.review summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:var(--muted)}
-@media(max-width:600px){body{padding:10px}.stats{grid-template-columns:repeat(2,1fr)}.card{padding:16px}.question{font-size:18px}.rounds{grid-template-columns:repeat(5,1fr)}}
+:root{--bg:#fff;--panel:#fff;--line:#e5e7eb;--text:#172033;--muted:#64748b;--green:#15803d;--red:#b91c1c;--blue:#2563eb}
+*{box-sizing:border-box}
+html{min-height:100%;background:#fff}
+body{margin:0;background:#fff;color:var(--text);font-family:Arial,"Noto Sans Devanagari",sans-serif;min-height:100vh;padding:14px}
+.wrap{width:100%;max-width:900px;margin:0 auto}
+.hero{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.kicker{color:#475569;font-weight:800;letter-spacing:1px;font-size:12px}
+.hero h1{margin:7px 0;font-size:clamp(22px,4vw,32px)}
+.hero p{color:var(--muted);margin:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}
+.stat b{display:block;font-size:20px;color:#172033}.stat span{font-size:11px;color:var(--muted)}
+.progress{height:6px;background:#f1f5f9;border-radius:20px;overflow:hidden;margin:10px 0}
+.bar{height:100%;width:0;background:#64748b;transition:width .3s}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:12px}
+.roundline{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.pill{background:#f8fafc;color:#334155;border:1px solid var(--line);border-radius:30px;padding:5px 10px;font-weight:bold;font-size:12px}
+.qno{color:var(--muted);font-size:13px}
+.question{font-size:clamp(17px,2.3vw,21px);line-height:1.4;margin:14px 0}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.option{border:1px solid #d1d5db;background:#fff;color:#172033;padding:11px 12px;border-radius:10px;text-align:left;font-size:clamp(14px,1.8vw,16px);line-height:1.3;cursor:pointer;min-height:44px}
+.option:disabled{cursor:default;opacity:1}.option.correct{background:#f0fdf4;border-color:#16a34a;color:#166534}.option.wrong{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.feedback{display:none;margin-top:10px;padding:9px 11px;border-radius:10px;line-height:1.4;font-size:14px;max-height:22vh;overflow:auto}
+.feedback.show{display:block}.feedback.good{background:#f0fdf4;border:1px solid #86efac;color:#166534}.feedback.bad{background:#fef2f2;border:1px solid #fca5a5;color:#991b1b}
+.student-input{width:100%;padding:12px;border-radius:9px;border:1px solid #d1d5db;background:#fff;color:#172033;font-size:16px}
+.controls{display:flex;justify-content:space-between;gap:8px;margin-top:14px;flex-wrap:nowrap}
+.btn{border:1px solid #d1d5db;border-radius:10px;padding:10px 14px;font-weight:700;font-size:14px;cursor:pointer;background:#fff;color:#172033}
+.primary{background:#172033;color:#fff;border-color:#172033}.secondary{background:#fff;color:#172033}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.rounds{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-top:10px}
+.rounddot{background:#fff;border:1px solid var(--line);border-radius:7px;padding:7px 2px;text-align:center;font-size:11px;color:var(--muted)}
+.rounddot.done{background:#f0fdf4;color:#166534;border-color:#86efac}.rounddot.active{border-color:#64748b;color:#172033}
+.result{display:none;text-align:center}.result.show{display:block}.scorebig{font-size:46px;color:#172033;font-weight:900}
+.review{margin-top:16px;text-align:left}.review details{background:#fff;border:1px solid var(--line);border-radius:9px;padding:10px;margin:7px 0}.review summary{cursor:pointer;font-weight:bold}.small{font-size:12px;color:var(--muted)}
+/* Active quiz: reserve the screen for one question and keep navigation at the bottom. */
+body.test-active{height:100svh;min-height:0;overflow:hidden;padding:8px}
+.test-active .wrap{height:calc(100svh - 16px);display:flex;flex-direction:column;min-height:0}
+.test-active .hero,.test-active .stats,.test-active .rounds{display:none!important}
+.test-active .progress{flex:0 0 5px;margin:0 0 7px}
+.test-active #quiz{flex:1;min-height:0;margin:0;padding:clamp(10px,2vh,18px);display:flex;flex-direction:column;overflow:hidden}
+.test-active .question{margin:clamp(8px,1.8vh,15px) 0}
+.test-active .options{gap:7px}
+.test-active .option{padding:clamp(8px,1.4vh,12px);min-height:clamp(40px,6.5vh,52px)}
+.test-active .feedback{flex:0 1 auto;max-height:18vh;margin-top:8px}
+.test-active .controls{margin-top:auto;padding-top:9px;flex:0 0 auto}
+.test-active .btn{padding:10px 12px;white-space:nowrap}
+@media(max-width:520px){
+ body{padding:9px}.stats{grid-template-columns:repeat(2,1fr)}
+ .card{padding:13px}.options{grid-template-columns:1fr;gap:6px}
+ .option{min-height:42px;padding:9px 10px}
+ .rounds{grid-template-columns:repeat(5,1fr)}
+ .controls{gap:6px}.btn{font-size:12px;padding:9px 10px}
+ .test-active{padding:6px}.test-active .wrap{height:calc(100svh - 12px)}
+ .test-active #quiz{padding:10px}
+ .test-active .question{font-size:clamp(15px,2.4vh,19px);line-height:1.32;margin:8px 0}
+ .test-active .option{font-size:clamp(13px,1.9vh,15px);min-height:clamp(38px,6vh,46px);padding:7px 9px}
+ .test-active .feedback{font-size:12px;line-height:1.3;max-height:16vh;padding:7px 9px}
+ .test-active .btn{font-size:12px;padding:9px 9px}
+}
+@media(max-height:650px){
+ .test-active .question{font-size:16px;margin:6px 0}
+ .test-active .option{min-height:36px;padding:6px 8px}
+ .test-active .feedback{max-height:13vh;font-size:11px;padding:6px 8px}
+ .test-active .controls{padding-top:5px}
+}
 </style>
 </head>
 <body>
@@ -183,6 +236,7 @@ function startTest(){
  if(!/^[0-9]{10}$/.test(studentMobile)){alert("सही 10 अंकों का मोबाइल नंबर डालें");return;}
  if(!$('consent').checked){alert("कृपया सहमति दें");return;}
  $('studentGate').style.display='none';
+  document.body.classList.add('test-active');
  document.querySelector('.stats').style.display='grid';
  document.querySelector('.progress').style.display='block';
  $('rounds').style.display='grid';
@@ -282,7 +336,8 @@ function showResult(){
 }
 function restart(){
  if(!confirm("क्या आप टेस्ट दोबारा शुरू करना चाहते हैं?"))return;
- current=0;score=0;roundCorrect=0;answeredCount=0;locked=false;userAnswers=[];recordSent=false;
+ document.body.classList.remove('test-active');
+  current=0;score=0;roundCorrect=0;answeredCount=0;locked=false;userAnswers=[];recordSent=false;
  $('quiz').style.display='none';$('result').classList.remove('show');
  $('studentGate').style.display='block';
  document.querySelector('.stats').style.display='none';
